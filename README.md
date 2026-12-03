@@ -17,7 +17,7 @@ I'm a backend-first .NET developer in Kyiv. I build trade and payment flows, rec
 <!-- plainsight:intro:end -->
 
 <!-- box:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-dark.svg"><img alt="Live from the box, read 1 Dec, 23:51 UTC: 178 containers running, 0 unhealthy; 104 hours coded in 30 days; 769 NuGet installs; 13 posts." src="assets/box-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-dark.svg"><img alt="Live from the box, read 3 Dec, 04:56 UTC: 178 containers running, 0 unhealthy; 92 hours coded in 30 days; 770 NuGet installs; 13 posts." src="assets/box-light.svg" width="100%"></picture>
 <!-- box:end -->
 
 <p align="center">
