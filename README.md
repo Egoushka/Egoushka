@@ -18,8 +18,8 @@ Read from GitHub at each redraw: the latest release, the last CI run on the main
 <!-- products:start -->
 <a href="https://github.com/Egoushka/chargehand"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chargehand-dark.svg"><img alt="chargehand: Code answers where every claim cites a file at a pinned commit. Latest release v0.19.41 (7 Dec), ci passing, last commit 8 Dec." src="assets/card-chargehand-light.svg" width="410"></picture></a>
 <a href="https://github.com/Egoushka/attest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-attest-dark.svg"><img alt="Attest: Validates ID, tax, VAT and postal codes for 87 countries. Latest release v1.2.1 (28 Sep), ci passing, last commit 8 Dec." src="assets/card-attest-light.svg" width="410"></picture></a>
-<a href="https://github.com/Egoushka/switchboard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-switchboard-dark.svg"><img alt="switchboard: One MCP front door to your tools; every write waits for a tap. Latest release none yet, ci passing, last commit 8 Dec." src="assets/card-switchboard-light.svg" width="410"></picture></a>
-<a href="https://github.com/Egoushka/chronicle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chronicle-dark.svg"><img alt="Chronicle: A chat archive as memory an assistant searches over MCP. Latest release v0.8.0 (25 Nov), ci passing, last commit 8 Dec." src="assets/card-chronicle-light.svg" width="410"></picture></a>
+<a href="https://github.com/Egoushka/switchboard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-switchboard-dark.svg"><img alt="switchboard: One MCP front door to your tools; every write waits for a tap. Latest release v1.3.0 (8 Dec), ci passing, last commit 8 Dec." src="assets/card-switchboard-light.svg" width="410"></picture></a>
+<a href="https://github.com/Egoushka/chronicle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chronicle-dark.svg"><img alt="Chronicle: A chat archive as memory an assistant searches over MCP. Latest release v0.8.3 (8 Dec), ci passing, last commit 8 Dec." src="assets/card-chronicle-light.svg" width="410"></picture></a>
 <!-- products:end -->
 
 ## Latest writing
@@ -33,8 +33,8 @@ Read from GitHub at each redraw: the latest release, the last CI run on the main
 <!-- posts:end -->
 
 <!-- box:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-dark.svg"><img alt="Live from the box, read 8 Dec, 13:03 UTC: 184 containers running, 1 unhealthy; 63 hours coded in 30 days; 770 NuGet installs; 13 posts." src="assets/box-light.svg" width="410"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img alt="Typed in the last 30 days: Markdown 41%, Text 14%, C# 13%, Typescript 9%, Bash 3%, YAML 3%, other 17%." src="assets/languages-light.svg" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-dark.svg"><img alt="Live from the box, read 8 Dec, 16:34 UTC: 182 containers running, 0 unhealthy; 61 hours coded in 30 days; 770 NuGet installs; 13 posts." src="assets/box-light.svg" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img alt="Typed in the last 30 days: Markdown 41%, Text 14%, C# 13%, Typescript 9%, Bash 4%, YAML 3%, other 16%." src="assets/languages-light.svg" width="410"></picture>
 <!-- box:end -->
 
 ## Help and feedback
