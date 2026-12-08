@@ -71,10 +71,10 @@ def attempt(what, fn):
         return None
 
 
-def svg(w, h, t, alt, body, below=0):
+def svg(w, h, t, alt, body, below=0, right=0):
     """A frame of w by h in the README system: 14px corners, a 1px rule, the 8px amber bar on the left edge.
-    `below` adds transparent space under it, since stacked images on GitHub touch."""
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h + below}" viewBox="0 0 {w} {h + below}" role="img" aria-label="{esc(alt)}">
+    `below` and `right` add transparent space, since images placed next to each other on GitHub touch."""
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w + right}" height="{h + below}" viewBox="0 0 {w + right} {h + below}" role="img" aria-label="{esc(alt)}">
 <style>
 text {{ font-family: {SANS}; }}
 .mono {{ font-family: {MONO}; }}
@@ -93,39 +93,50 @@ def label(t, x, y, text, color="muted", anchor="start", size=17):
             f'text-anchor="{anchor}">{esc(text)}</text>')
 
 
-# ---------------------------------------------------------------- live dashboard
+# ---------------------------------------------------------------- live from the box
 
-def dashboard(t, box):
-    w, h = 1200, 336
+# Every widget is a card drawn CARD_W wide and placed inline at that width: two side by side where the README column is wide
+# enough (desktop), one per row where it is not, where GitHub scales each down to the column (a 375px phone shows
+# them at 293/410 = 0.71 (measured on github.com at 375px), so the smallest text, 17 here, still reads at 12px).
+CARD_W, CARD_H, GAP = 400, 226, 10
+
+
+BOX_H = CARD_H
+
+
+def box_card(t, box):
+    w, h = CARD_W, BOX_H
     live, out = box["live"], []
-    out.append(label(t, 48, 56, "live from the box" if live else "the box went silent", "muted" if live else "bad", size=20))
-    right = f"read {box['read']}" if live else f"no report since {box['since']}"
-    out.append(label(t, w - 48, 56, right, anchor="end", size=18))
+    out.append(label(t, 32, 40, f"from the box, {box['read']}" if live else f"box silent since {box['since']}",
+                     "muted" if live else "bad", size=17))
     tiles = box["tiles"] if live else [("—", l, "", "muted") for _, l, _, _ in box["tiles"]]
-    tw = (w - 96 - 3 * 16) / 4
     for i, (value, name, sub, sub_color) in enumerate(tiles):
-        x = 48 + i * (tw + 16)
-        out.append(f'<rect x="{x:.1f}" y="82" width="{tw:.1f}" height="128" rx="10" fill="{t["tile"]}" stroke="{t["rule"]}"/>'
-                   f'<text x="{x + 24:.1f}" y="140" font-size="46" font-weight="700" letter-spacing="-1" fill="{t["ink"]}">{esc(value)}</text>'
-                   f'<text x="{x + 24:.1f}" y="170" font-size="18" fill="{t["muted"]}">{esc(name)}</text>'
-                   + label(t, f"{x + 24:.1f}", 194, sub, sub_color, size=15))
-    if live and box["languages"]:
+        x, y = 32 + (i % 2) * 176, 82 + (i // 2) * 84
+        out.append(f'<text x="{x}" y="{y}" font-size="30" font-weight="700" letter-spacing="-.5" fill="{t["ink"]}">{esc(value)}</text>'
+                   f'<text x="{x}" y="{y + 22}" font-size="17" fill="{t["muted"]}">{esc(name)}</text>'
+                   + label(t, x, y + 42, sub, sub_color, size=17))
+    return svg(w, h, t, box["alt"], "".join(out), below=GAP, right=GAP)
+
+
+def languages_card(t, box):
+    w, h = CARD_W, BOX_H
+    out = [label(t, 32, 40, "typed in the last 30 days", size=17)]
+    if box["live"] and box["languages"]:
         # One accent, stepped down in strength per language: the share is the data, not the hue.
-        out.append(label(t, 48, 252, "typed in the last 30 days", size=16))
-        x, bw, lx = 48.0, w - 96, 48.0
+        x, bw = 32.0, w - 60
         for i, (name, pct) in enumerate(box["languages"]):
-            op = max(1 - i * 0.16, 0.14)
+            op = max(1 - i * 0.14, 0.14)
             sw = bw * pct / 100
-            out.append(f'<rect x="{x:.1f}" y="266" width="{max(sw - 3, 1):.1f}" height="10" rx="2" fill="{t["accent"]}" fill-opacity="{op:.2f}"/>')
+            out.append(f'<rect x="{x:.1f}" y="58" width="{max(sw - 3, 1):.1f}" height="12" rx="2" fill="{t["accent"]}" fill-opacity="{op:.2f}"/>')
             x += sw
-            text = f"{name} {pct}%"
-            out.append(f'<rect x="{lx:.1f}" y="294" width="10" height="10" rx="2" fill="{t["accent"]}" fill-opacity="{op:.2f}"/>'
-                       + label(t, f"{lx + 16:.1f}", 304, text, size=15))
-            lx += len(text) * 15 * 0.602 + 44
-    elif not live:
-        out.append(f'<text x="48" y="270" font-size="18" fill="{t["muted"]}">The cron job on the box stopped writing status.json. '
-                   'This card recovers on its own when it starts again.</text>')
-    return svg(w, h, t, box["alt"], "".join(out))
+            lx, ly = 32 + (i % 2) * 176, 100 + (i // 2) * 30
+            out.append(f'<rect x="{lx}" y="{ly - 11}" width="11" height="11" rx="2" fill="{t["accent"]}" fill-opacity="{op:.2f}"/>'
+                       + label(t, lx + 19, ly, f"{name} {pct}%", "ink", size=17))
+    else:
+        for i, l in enumerate(wrap("The cron job on the box stopped writing status.json. This card recovers on its own "
+                                   "when it starts again.", 17, w - 64)):
+            out.append(f'<text x="32" y="{92 + i * 24}" font-size="17" fill="{t["muted"]}">{esc(l)}</text>')
+    return svg(w, h, t, box["lang_alt"], "".join(out), below=GAP, right=GAP)
 
 
 # ---------------------------------------------------------------- product cards
@@ -154,25 +165,42 @@ def read_product(repo, now):
                 released=released and day(released, now), ci=ci, commit=day(pushed, now))
 
 
+def wrap(text, size, width):
+    """Split text into lines that fit width, from an average sans glyph of 0.52em (wide enough for the system fonts)."""
+    lines, line = [], ""
+    for word in text.split():
+        trial = f"{line} {word}".strip()
+        if line and len(trial) * size * 0.52 > width:
+            lines.append(line)
+            line = word
+        else:
+            line = trial
+    return lines + [line]
+
+
 def card(t, name, promise, what, s):
-    w, h = 800, 160
+    w, h = CARD_W, CARD_H
     ci_word = {"success": "ci passing", "failure": "ci failing", None: "no ci run"}.get(s["ci"], f"ci {s['ci']}")
-    parts = [(s["release"], "accent") if s["release"] else ("no release yet", "muted")]
-    if s["released"]:
-        parts.append((f"({s['released']})", "muted"))
-    parts += [(ci_word, "bad" if s["ci"] == "failure" else "muted"), (f"commit {s['commit']}", "muted")]
-    status, sep = "", f'<tspan fill="{t["rule"]}"> · </tspan>'
-    for i, (p, c) in enumerate(parts):
-        status += ("" if i == 0 else " " if p.startswith("(") else sep) + f'<tspan fill="{t[c]}">{esc(p)}</tspan>'
+    sep = f'<tspan fill="{t["rule"]}"> · </tspan>'
+    release = (f'<tspan fill="{t["accent"]}">{esc(s["release"])}</tspan>'
+               + (f'<tspan fill="{t["muted"]}">, released {esc(s["released"])}</tspan>' if s["released"] else "")
+               if s["release"] else f'<tspan fill="{t["muted"]}">no release yet</tspan>')
+    health = (f'<tspan fill="{t["bad" if s["ci"] == "failure" else "muted"]}">{esc(ci_word)}</tspan>' + sep
+              + f'<tspan fill="{t["muted"]}">last commit {esc(s["commit"])}</tspan>')
     meta = " · ".join(x for x in (s["language"], what) if x)
-    body = (f'<text x="44" y="56" font-size="34" font-weight="700" letter-spacing="-.5" fill="{t["ink"]}">{esc(name)}</text>'
-            + label(t, w - 36, 54, meta, size=18, anchor="end")
-            + f'<text x="44" y="94" font-size="23" fill="{t["ink"]}">{esc(promise)}</text>'
-            f'<rect x="44" y="113" width="{w - 80}" height="1" fill="{t["rule"]}"/>'
-            f'<text class="mono" x="44" y="141" font-size="20">{status}</text>')
+    lines = wrap(promise, 18, w - 64)
+    if len(lines) > 2:
+        raise ValueError(f"{name}: the promise takes {len(lines)} lines on a card, 2 fit; shorten it in PRODUCTS")
+    body = (label(t, 32, 40, meta, size=17)
+            + f'<text x="32" y="74" font-size="26" font-weight="700" letter-spacing="-.4" fill="{t["ink"]}">{esc(name)}</text>'
+            + "".join(f'<text x="32" y="{106 + i * 24}" font-size="18" fill="{t["ink"]}">{esc(l)}</text>'
+                      for i, l in enumerate(lines))
+            + f'<rect x="32" y="150" width="{w - 60}" height="1" fill="{t["rule"]}"/>'
+            f'<text class="mono" x="32" y="178" font-size="17">{release}</text>'
+            f'<text class="mono" x="32" y="203" font-size="17">{health}</text>')
     alt = f"{name}: {promise} Latest release {s['release'] or 'none yet'}" + (f" ({s['released']})" if s["released"] else "") \
         + f", {ci_word}, last commit {s['commit']}."
-    return svg(w, h, t, alt, body, below=12), alt
+    return svg(w, h, t, alt, body, below=GAP, right=GAP), alt
 
 
 # ---------------------------------------------------------------- data
@@ -195,14 +223,16 @@ def read_box(status, feed, now):
     unhealthy = status["unhealthy"]
     tiles = [
         (str(status["containers"]), "containers running", f"{unhealthy} unhealthy", "muted" if unhealthy == 0 else "bad"),
-        (f"{coding.get('hours', 0)}h", "coded in 30 days", "self-hosted Wakapi", "muted"),
-        (f"{package.get('downloads', 0):,}", "NuGet installs", f"{package.get('id', 'Attest')} v{package.get('version', '?')}", "muted"),
+        (f"{coding.get('hours', 0)}h", "coded in 30 days", "on Wakapi", "muted"),
+        (f"{package.get('downloads', 0):,}", "NuGet installs", f"{package.get('id', 'Attest')} {package.get('version', '?')}", "muted"),
         (str(len(posts)), "posts written", f"latest {latest.day} {latest:%b}", "muted"),
     ]
     alt = (f"Live from the box, read {read}: {status['containers']} containers running, {unhealthy} unhealthy; "
            f"{coding.get('hours', 0)} hours coded in 30 days; {package.get('downloads', 0)} NuGet installs; {len(posts)} posts."
            if live else f"The box has not reported since {read}.")
-    return dict(live=live, read=read, since=read, containers=status["containers"], unhealthy=unhealthy,
+    lang_alt = ("Typed in the last 30 days: " + ", ".join(f"{n} {p}%" for n, p in langs) + "."
+                if live and langs else "No coding report from the box.")
+    return dict(live=live, read=read, lang_alt=lang_alt, since=read, containers=status["containers"], unhealthy=unhealthy,
                 tiles=tiles, languages=langs, alt=alt, posts=posts)
 
 
@@ -232,9 +262,12 @@ def main():
         if not box["live"]:
             problems.append(f"status.json is stale: the box has not reported since {box['read']}")
         for theme, t in THEMES.items():
-            write(f"box-{theme}.svg", dashboard(t, box))
-        readme = put(readme, "box", f'<picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-dark.svg">'
-                                    f'<img alt="{esc(box["alt"])}" src="assets/box-light.svg" width="100%"></picture>')
+            write(f"box-{theme}.svg", box_card(t, box))
+            write(f"languages-{theme}.svg", languages_card(t, box))
+        readme = put(readme, "box", "\n".join(
+            f'<picture><source media="(prefers-color-scheme: dark)" srcset="assets/{n}-dark.svg">'
+            f'<img alt="{esc(alt)}" src="assets/{n}-light.svg" width="{CARD_W + GAP}"></picture>'
+            for n, alt in (("box", box["alt"]), ("languages", box["lang_alt"]))))
         readme = put(readme, "posts", "\n".join(
             f"- `{datetime.fromisoformat(p['date_published'].replace('Z', '+00:00')):%d %b}` &nbsp;[{p['title']}]({p['url']})"
             for p in box["posts"][:5]))
@@ -250,7 +283,7 @@ def main():
                 write(f"card-{slug}-{theme}.svg", drawing)
         cards.append(f'<a href="https://github.com/{repo}"><picture><source media="(prefers-color-scheme: dark)" '
                      f'srcset="assets/card-{slug}-dark.svg"><img alt="{esc(alt)}" src="assets/card-{slug}-light.svg" '
-                     f'width="100%"></picture></a>')
+                     f'width="{CARD_W + GAP}"></picture></a>')
     readme = put(readme, "products", "\n".join(cards))
 
     with open(README, "w", encoding="utf-8") as f:

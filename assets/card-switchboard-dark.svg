@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="172" viewBox="0 0 800 172" role="img" aria-label="switchboard: One MCP front door to your tools; every write waits for a tap. Latest release none yet, ci passing, last commit 8 Dec.">
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="236" viewBox="0 0 410 236" role="img" aria-label="switchboard: One MCP front door to your tools; every write waits for a tap. Latest release none yet, ci passing, last commit 8 Dec.">
 <style>
 text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
 .mono { font-family: ui-monospace, 'SF Mono', Menlo, 'Cascadia Mono', 'DejaVu Sans Mono', Consolas, monospace; }
 </style>
-<defs><clipPath id="frame"><rect width="800" height="160" rx="14"/></clipPath></defs>
-<g clip-path="url(#frame)"><rect width="800" height="160" fill="#111215"/>
-<rect x=".5" y=".5" width="799" height="159" rx="14" fill="none" stroke="#2a2c31"/>
-<rect width="8" height="160" fill="#f2a03d"/>
-<text x="44" y="56" font-size="34" font-weight="700" letter-spacing="-.5" fill="#f2f0eb">switchboard</text><text class="mono" x="764" y="54" font-size="18" fill="#a19c92" text-anchor="end">Python · MCP gateway</text><text x="44" y="94" font-size="23" fill="#f2f0eb">One MCP front door to your tools; every write waits for a tap.</text><rect x="44" y="113" width="720" height="1" fill="#2a2c31"/><text class="mono" x="44" y="141" font-size="20"><tspan fill="#a19c92">no release yet</tspan><tspan fill="#2a2c31"> · </tspan><tspan fill="#a19c92">ci passing</tspan><tspan fill="#2a2c31"> · </tspan><tspan fill="#a19c92">commit 8 Dec</tspan></text></g>
+<defs><clipPath id="frame"><rect width="400" height="226" rx="14"/></clipPath></defs>
+<g clip-path="url(#frame)"><rect width="400" height="226" fill="#111215"/>
+<rect x=".5" y=".5" width="399" height="225" rx="14" fill="none" stroke="#2a2c31"/>
+<rect width="8" height="226" fill="#f2a03d"/>
+<text class="mono" x="32" y="40" font-size="17" fill="#a19c92" text-anchor="start">Python · MCP gateway</text><text x="32" y="74" font-size="26" font-weight="700" letter-spacing="-.4" fill="#f2f0eb">switchboard</text><text x="32" y="106" font-size="18" fill="#f2f0eb">One MCP front door to your tools;</text><text x="32" y="130" font-size="18" fill="#f2f0eb">every write waits for a tap.</text><rect x="32" y="150" width="340" height="1" fill="#2a2c31"/><text class="mono" x="32" y="178" font-size="17"><tspan fill="#a19c92">no release yet</tspan></text><text class="mono" x="32" y="203" font-size="17"><tspan fill="#a19c92">ci passing</tspan><tspan fill="#2a2c31"> · </tspan><tspan fill="#a19c92">last commit 8 Dec</tspan></text></g>
 </svg>
