@@ -1,0 +1,15 @@
+name = "Yehor-Hrabovskyi"
+# The kit allows letters, digits and ._- in a name, so the banner shows the name as a slug; the promise spells it.
+promise = "Yehor Hrabovskyi, a backend-leaning full-stack developer in Kyiv: payment and trade flows in .NET at work, tools for coding agents in my own time."
+kind = "profile"
+tags = ["Kyiv", "C# / .NET", "Rust", "MCP", "self-hosted"]
+# Real lines: Attest's own example from its README.
+specimen = [
+  "$ dotnet add package Attest",
+  "",
+  "using Attest;",
+  "",
+  "var result = Identifiers.ValidateVat(\"BE0428759496\");",
+  "Console.WriteLine(result.IsValid ? \"ok\" : result.Detail);",
+  "// Invalid checksum.",
+]

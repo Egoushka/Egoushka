@@ -1,40 +1,28 @@
-<a href="https://hrabovskyi.online">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img alt="Yehor Hrabovskyi, backend-first .NET developer in Kyiv" src="assets/header-light.svg" width="100%">
-  </picture>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/banner-dark.svg">
+  <img alt="Yehor-Hrabovskyi: Yehor Hrabovskyi, a backend-leaning full-stack developer in Kyiv: payment and trade flows in .NET at work, tools for coding agents in my own time." src=".github/readme/banner-light.svg" width="100%">
+</picture>
 
-<p align="center">
-  <a href="https://hrabovskyi.online"><img alt="hrabovskyi.online" src="https://img.shields.io/badge/hrabovskyi.online-f2a03d?style=for-the-badge&logo=googlechrome&logoColor=0a0b0d&labelColor=f2a03d"></a>
-  <a href="https://www.linkedin.com/in/yehor-hrabovskyi"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-111215?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2YyZjRmNiIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU1di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTMgMS40NS0yLjEzIDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEyIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTJ6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1YzEgMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMjEgMCAyMi4yMiAweiIvPjwvc3ZnPg=="></a>
-  <a href="https://www.nuget.org/packages/Attest"><img alt="Attest on NuGet" src="https://img.shields.io/nuget/dt/Attest?style=for-the-badge&logo=nuget&logoColor=f2f4f6&label=Attest%20installs&labelColor=111215&color=004880"></a>
-  <a href="https://hrabovskyi.online/feed.xml"><img alt="RSS" src="https://img.shields.io/badge/RSS-111215?style=for-the-badge&logo=rss&logoColor=f2a03d"></a>
-</p>
+Yehor Hrabovskyi, a backend-leaning full-stack developer in Kyiv: payment and trade flows in .NET at work, tools for coding agents in my own time.
+
+<p><a href="https://hrabovskyi.online">hrabovskyi.online</a> &nbsp;·&nbsp; <a href="https://hrabovskyi.online/writing/">Writing</a> (<a href="https://hrabovskyi.online/feed.xml">RSS</a>) &nbsp;·&nbsp; <a href="https://www.nuget.org/packages/Attest">Attest&nbsp;on&nbsp;NuGet</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/yehor-hrabovskyi">LinkedIn</a></p>
 
 <!-- plainsight:intro:start -->
 I'm a backend-first .NET developer in Kyiv. I build trade and payment flows, reconciliation and third-party integrations for a European crypto brokerage. I run everything I make on one Hetzner server, deployed from Git. I maintain Attest, a C# library that validates national identification numbers, tax identification numbers, VAT codes and postal codes for 87 countries. I work with C#, .NET, Angular and TypeScript at work, and Python, Kotlin, Postgres and Next.js on my own projects.
 <!-- plainsight:intro:end -->
 
-<!-- box:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-dark.svg"><img alt="Live from the box, read 7 Dec, 16:50 UTC: 175 containers running, 0 unhealthy; 66 hours coded in 30 days; 770 NuGet installs; 13 posts." src="assets/box-light.svg" width="100%"></picture>
-<!-- box:end -->
+## What I build
 
-<p align="center">
-  <a href="https://github.com/Egoushka/attest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-attest-dark.svg"><img alt="Attest" src="assets/card-attest-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/Egoushka/chargehand"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chargehand-dark.svg"><img alt="chargehand" src="assets/card-chargehand-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/Egoushka/chronicle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chronicle-dark.svg"><img alt="Chronicle" src="assets/card-chronicle-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/nytka-app/server"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-server-dark.svg"><img alt="Nytka" src="assets/card-server-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/Egoushka/switchboard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-switchboard-dark.svg"><img alt="switchboard" src="assets/card-switchboard-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/Egoushka/devbox-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-devbox-mcp-dark.svg"><img alt="devbox-mcp" src="assets/card-devbox-mcp-light.svg" width="49%"></picture></a>
-</p>
+Read from GitHub at each redraw: the latest release, the last CI run on the main branch, the last commit.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img alt="Stack: C#, .NET, Angular, TypeScript at work; Python, Kotlin, Postgres, Next.js on my own projects; Docker, Linux, Cloudflare, Redis, Grafana, Prometheus, GitHub Actions and Bash on the box" src="assets/stack-light.svg" width="100%">
-</picture>
+<!-- products:start -->
+<a href="https://github.com/Egoushka/chargehand"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chargehand-dark.svg"><img alt="chargehand: Code answers where every claim cites a file at a pinned commit. Latest release v0.19.41 (7 Dec), ci passing, last commit 8 Dec." src="assets/card-chargehand-light.svg" width="410"></picture></a>
+<a href="https://github.com/Egoushka/attest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-attest-dark.svg"><img alt="Attest: Validates ID, tax, VAT and postal codes for 87 countries. Latest release v1.2.1 (28 Sep), ci passing, last commit 8 Dec." src="assets/card-attest-light.svg" width="410"></picture></a>
+<a href="https://github.com/Egoushka/switchboard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-switchboard-dark.svg"><img alt="switchboard: One MCP front door to your tools; every write waits for a tap. Latest release none yet, ci passing, last commit 8 Dec." src="assets/card-switchboard-light.svg" width="410"></picture></a>
+<a href="https://github.com/Egoushka/chronicle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chronicle-dark.svg"><img alt="Chronicle: A chat archive as memory an assistant searches over MCP. Latest release v0.8.0 (25 Nov), ci passing, last commit 8 Dec." src="assets/card-chronicle-light.svg" width="410"></picture></a>
+<!-- products:end -->
 
-### Latest writing
+## Latest writing
 
 <!-- posts:start -->
 - `27 Nov` &nbsp;[Commit the answer, not the prompt: a lock file for model-written C#](https://hrabovskyi.online/writing/implock/?utm_source=feed&utm_medium=rss)
@@ -44,9 +32,13 @@ I'm a backend-first .NET developer in Kyiv. I build trade and payment flows, rec
 - `29 Sep` &nbsp;[My search scored 48.2% on its first eval. Then I found the scoreboard was wrong twice.](https://hrabovskyi.online/writing/chronicle-vs-grep/?utm_source=feed&utm_medium=rss)
 <!-- posts:end -->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
-  <img alt="My GitHub contributions, eaten by a snake" src="assets/snake-light.svg" width="100%">
-</picture>
+<!-- box:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-dark.svg"><img alt="Live from the box, read 8 Dec, 13:03 UTC: 184 containers running, 1 unhealthy; 63 hours coded in 30 days; 770 NuGet installs; 13 posts." src="assets/box-light.svg" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img alt="Typed in the last 30 days: Markdown 41%, Text 14%, C# 13%, Typescript 9%, Bash 3%, YAML 3%, other 17%." src="assets/languages-light.svg" width="410"></picture>
+<!-- box:end -->
 
-<sub>The cards redraw daily from <a href="https://hrabovskyi.online/status.json">status.json</a>, written by cron on the box. <a href="https://github.com/Egoushka/Egoushka/blob/main/scripts/render.py">How</a>.</sub>
+## Help and feedback
+
+A question or a bug in one of the projects: open an issue in its repo ([chargehand](https://github.com/Egoushka/chargehand/issues), [Attest](https://github.com/Egoushka/attest/issues), [switchboard](https://github.com/Egoushka/switchboard/issues), [Chronicle](https://github.com/Egoushka/chronicle/issues)). Anything else: write to me through [hrabovskyi.online](https://hrabovskyi.online).
+
+<sub>The cards redraw daily from the GitHub API and <a href="https://hrabovskyi.online/status.json">status.json</a>. <a href="https://github.com/Egoushka/Egoushka/blob/main/scripts/render.py">How</a>.</sub>
