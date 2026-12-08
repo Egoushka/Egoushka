@@ -10,7 +10,7 @@ git config user.name "github-actions[bot]"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
 if [ -n "$(git status --porcelain)" ]; then
-  git add -A assets README.md
+  git add -A README.md
   git commit -m "profile: redraw from hrabovskyi.online"
 else
   age=$(( $(date +%s) - $(git log -1 --format=%ct) ))
