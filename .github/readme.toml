@@ -1,0 +1,14 @@
+name = "Egoushka"
+promise = "Yehor Hrabovskyi, a backend .NET developer in Kyiv: payment and trade flows at work, self-hosted tools for coding agents in my own time."
+kind = "profile"
+tags = ["Kyiv", "C# / .NET", "MCP", "self-hosted"]
+# Real lines: Attest's own example from its README.
+specimen = [
+  "$ dotnet add package Attest",
+  "",
+  "using Attest;",
+  "",
+  "var result = Identifiers.ValidateVat(\"BE0428759496\");",
+  "Console.WriteLine(result.IsValid ? \"ok\" : result.Detail);",
+  "// Invalid checksum.",
+]
