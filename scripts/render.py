@@ -96,7 +96,7 @@ def label(t, x, y, text, color="muted", anchor="start", size=17):
 # ---------------------------------------------------------------- live dashboard
 
 def dashboard(t, box):
-    w, h = 1200, 300
+    w, h = 1200, 336
     live, out = box["live"], []
     out.append(label(t, 48, 56, "live from the box" if live else "the box went silent", "muted" if live else "bad", size=20))
     right = f"read {box['read']}" if live else f"no report since {box['since']}"
@@ -110,23 +110,20 @@ def dashboard(t, box):
                    f'<text x="{x + 24:.1f}" y="170" font-size="18" fill="{t["muted"]}">{esc(name)}</text>'
                    + label(t, f"{x + 24:.1f}", 194, sub, sub_color, size=15))
     if live and box["languages"]:
-        out.append(label(t, 48, 250, "typed in the last 30 days", size=16))
         # One accent, stepped down in strength per language: the share is the data, not the hue.
-        x, bw, ly = 300.0, w - 348, 244
-        lx = 300.0
+        out.append(label(t, 48, 252, "typed in the last 30 days", size=16))
+        x, bw, lx = 48.0, w - 96, 48.0
         for i, (name, pct) in enumerate(box["languages"]):
+            op = max(1 - i * 0.16, 0.14)
             sw = bw * pct / 100
-            op = max(1 - i * 0.17, 0.15)
-            out.append(f'<rect x="{x:.1f}" y="{ly - 4}" width="{max(sw - 2, 1):.1f}" height="8" rx="2" fill="{t["accent"]}" fill-opacity="{op:.2f}"/>')
+            out.append(f'<rect x="{x:.1f}" y="266" width="{max(sw - 3, 1):.1f}" height="10" rx="2" fill="{t["accent"]}" fill-opacity="{op:.2f}"/>')
             x += sw
-        for i, (name, pct) in enumerate(box["languages"]):
             text = f"{name} {pct}%"
-            op = max(1 - i * 0.17, 0.15)
-            out.append(f'<rect x="{lx:.1f}" y="{ly + 22}" width="10" height="10" rx="2" fill="{t["accent"]}" fill-opacity="{op:.2f}"/>'
-                       + label(t, f"{lx + 16:.1f}", ly + 32, text, size=15))
-            lx += len(text) * 15 * 0.602 + 40
+            out.append(f'<rect x="{lx:.1f}" y="294" width="10" height="10" rx="2" fill="{t["accent"]}" fill-opacity="{op:.2f}"/>'
+                       + label(t, f"{lx + 16:.1f}", 304, text, size=15))
+            lx += len(text) * 15 * 0.602 + 44
     elif not live:
-        out.append(f'<text x="48" y="256" font-size="18" fill="{t["muted"]}">The cron job on the box stopped writing status.json. '
+        out.append(f'<text x="48" y="270" font-size="18" fill="{t["muted"]}">The cron job on the box stopped writing status.json. '
                    'This card recovers on its own when it starts again.</text>')
     return svg(w, h, t, box["alt"], "".join(out))
 
@@ -158,22 +155,24 @@ def read_product(repo, now):
 
 
 def card(t, name, promise, what, s):
-    w, h = 800, 168
+    w, h = 800, 160
     ci_word = {"success": "ci passing", "failure": "ci failing", None: "no ci run"}.get(s["ci"], f"ci {s['ci']}")
     parts = [(s["release"], "accent") if s["release"] else ("no release yet", "muted")]
     if s["released"]:
-        parts.append((f"released {s['released']}", "muted"))
-    parts += [(ci_word, "bad" if s["ci"] == "failure" else "muted"), (f"last commit {s['commit']}", "muted")]
-    status = "".join((f'<tspan fill="{t["rule"]}"> · </tspan>' if i else "") + f'<tspan fill="{t[c]}">{esc(p)}</tspan>'
-                     for i, (p, c) in enumerate(parts))
+        parts.append((f"({s['released']})", "muted"))
+    parts += [(ci_word, "bad" if s["ci"] == "failure" else "muted"), (f"commit {s['commit']}", "muted")]
+    status, sep = "", f'<tspan fill="{t["rule"]}"> · </tspan>'
+    for i, (p, c) in enumerate(parts):
+        status += ("" if i == 0 else " " if p.startswith("(") else sep) + f'<tspan fill="{t[c]}">{esc(p)}</tspan>'
     meta = " · ".join(x for x in (s["language"], what) if x)
-    body = (f'<text x="44" y="60" font-size="34" font-weight="700" letter-spacing="-.5" fill="{t["ink"]}">{esc(name)}</text>'
-            + label(t, w - 36, 58, meta, size=17, anchor="end")
-            + f'<text x="44" y="102" font-size="22" fill="{t["ink"]}">{esc(promise)}</text>'
-            f'<rect x="44" y="122" width="{w - 80}" height="1" fill="{t["rule"]}"/>'
-            f'<text class="mono" x="44" y="150" font-size="18">{status}</text>')
-    alt = f"{name}: {promise} {', '.join(p for p, _ in parts)}."
-    return svg(w, h, t, alt, body, below=14), alt
+    body = (f'<text x="44" y="56" font-size="34" font-weight="700" letter-spacing="-.5" fill="{t["ink"]}">{esc(name)}</text>'
+            + label(t, w - 36, 54, meta, size=18, anchor="end")
+            + f'<text x="44" y="94" font-size="23" fill="{t["ink"]}">{esc(promise)}</text>'
+            f'<rect x="44" y="113" width="{w - 80}" height="1" fill="{t["rule"]}"/>'
+            f'<text class="mono" x="44" y="141" font-size="20">{status}</text>')
+    alt = f"{name}: {promise} Latest release {s['release'] or 'none yet'}" + (f" ({s['released']})" if s["released"] else "") \
+        + f", {ci_word}, last commit {s['commit']}."
+    return svg(w, h, t, alt, body, below=12), alt
 
 
 # ---------------------------------------------------------------- data

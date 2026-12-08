@@ -5,7 +5,7 @@
 
 Yehor Hrabovskyi, a backend .NET developer in Kyiv: payment and trade flows at work, self-hosted tools for coding agents in my own time.
 
-<p><a href="https://hrabovskyi.online">hrabovskyi.online</a> &nbsp;·&nbsp; <a href="https://hrabovskyi.online/writing/">Writing</a> (<a href="https://hrabovskyi.online/feed.xml">RSS</a>) &nbsp;·&nbsp; <a href="https://www.nuget.org/packages/Attest">Attest on NuGet</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/yehor-hrabovskyi">LinkedIn</a></p>
+<p><a href="https://hrabovskyi.online">hrabovskyi.online</a> &nbsp;·&nbsp; <a href="https://hrabovskyi.online/writing/">Writing</a> (<a href="https://hrabovskyi.online/feed.xml">RSS</a>) &nbsp;·&nbsp; <a href="https://www.nuget.org/packages/Attest">Attest&nbsp;on&nbsp;NuGet</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/yehor-hrabovskyi">LinkedIn</a></p>
 
 <!-- plainsight:intro:start -->
 I'm a backend-first .NET developer in Kyiv. I build trade and payment flows, reconciliation and third-party integrations for a European crypto brokerage. I run everything I make on one Hetzner server, deployed from Git. I maintain Attest, a C# library that validates national identification numbers, tax identification numbers, VAT codes and postal codes for 87 countries. I work with C#, .NET, Angular and TypeScript at work, and Python, Kotlin, Postgres and Next.js on my own projects.
@@ -13,13 +13,13 @@ I'm a backend-first .NET developer in Kyiv. I build trade and payment flows, rec
 
 ## What I build
 
-Each card is read from GitHub when the profile redraws: the latest release, the last CI run on the main branch, the last commit.
+Read from GitHub at each redraw: the latest release, the last CI run on the main branch, the last commit.
 
 <!-- products:start -->
-<a href="https://github.com/Egoushka/chargehand"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chargehand-dark.svg"><img alt="chargehand: Code answers where every claim cites a file at a pinned commit. v0.19.41, released 7 Dec, ci passing, last commit 8 Dec." src="assets/card-chargehand-light.svg" width="100%"></picture></a>
-<a href="https://github.com/Egoushka/attest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-attest-dark.svg"><img alt="Attest: Validates ID, tax, VAT and postal codes for 87 countries. v1.2.1, released 28 Sep, ci passing, last commit 7 Dec." src="assets/card-attest-light.svg" width="100%"></picture></a>
-<a href="https://github.com/Egoushka/switchboard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-switchboard-dark.svg"><img alt="switchboard: One MCP front door to your tools; every write waits for a tap. no release yet, ci passing, last commit 8 Dec." src="assets/card-switchboard-light.svg" width="100%"></picture></a>
-<a href="https://github.com/Egoushka/chronicle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chronicle-dark.svg"><img alt="Chronicle: A chat archive as memory an assistant searches over MCP. v0.8.0, released 25 Nov, ci passing, last commit 8 Dec." src="assets/card-chronicle-light.svg" width="100%"></picture></a>
+<a href="https://github.com/Egoushka/chargehand"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chargehand-dark.svg"><img alt="chargehand: Code answers where every claim cites a file at a pinned commit. Latest release v0.19.41 (7 Dec), ci passing, last commit 8 Dec." src="assets/card-chargehand-light.svg" width="100%"></picture></a>
+<a href="https://github.com/Egoushka/attest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-attest-dark.svg"><img alt="Attest: Validates ID, tax, VAT and postal codes for 87 countries. Latest release v1.2.1 (28 Sep), ci passing, last commit 7 Dec." src="assets/card-attest-light.svg" width="100%"></picture></a>
+<a href="https://github.com/Egoushka/switchboard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-switchboard-dark.svg"><img alt="switchboard: One MCP front door to your tools; every write waits for a tap. Latest release none yet, ci passing, last commit 8 Dec." src="assets/card-switchboard-light.svg" width="100%"></picture></a>
+<a href="https://github.com/Egoushka/chronicle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chronicle-dark.svg"><img alt="Chronicle: A chat archive as memory an assistant searches over MCP. Latest release v0.8.0 (25 Nov), ci passing, last commit 8 Dec." src="assets/card-chronicle-light.svg" width="100%"></picture></a>
 <!-- products:end -->
 
 ## Latest writing
