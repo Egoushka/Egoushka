@@ -70,6 +70,6 @@ Every public project, with its latest release and the last CI run on its main br
 
 ## Help and feedback
 
-A question or a bug in one of the projects: open an issue in its repo ([chargehand](https://github.com/Egoushka/chargehand/issues), [Attest](https://github.com/Egoushka/attest/issues), [switchboard](https://github.com/Egoushka/switchboard/issues), [Chronicle](https://github.com/Egoushka/chronicle/issues)). Anything else: write to me through [hrabovskyi.online](https://hrabovskyi.online).
+A question or a bug in one of the projects: open an issue in its repo (each project above links to it). Anything else: write to me through [hrabovskyi.online](https://hrabovskyi.online).
 
 <sub>The lists above redraw daily from the GitHub API and <a href="https://hrabovskyi.online/status.json">status.json</a>. <a href="https://github.com/Egoushka/Egoushka/blob/main/scripts/render.py">How</a>.</sub>
