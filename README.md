@@ -16,25 +16,25 @@ I'm a backend-first .NET developer in Kyiv. I build trade and payment flows, rec
 Read from GitHub at each redraw: the latest release, the last CI run on the main branch, the last commit.
 
 <!-- products:start -->
-<a href="https://github.com/Egoushka/chargehand"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chargehand-dark.svg"><img alt="chargehand: Code answers where every claim cites a file at a pinned commit. Latest release v0.19.59 (14 Dec), ci cancelled, last commit 14 Dec." src="assets/card-chargehand-light.svg" width="410"></picture></a>
-<a href="https://github.com/Egoushka/attest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-attest-dark.svg"><img alt="Attest: Validates ID, tax, VAT and postal codes for 87 countries. Latest release v1.2.1 (28 Sep), ci passing, last commit 14 Dec." src="assets/card-attest-light.svg" width="410"></picture></a>
-<a href="https://github.com/Egoushka/switchboard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-switchboard-dark.svg"><img alt="switchboard: One MCP front door to your tools; every write waits for a tap. Latest release v1.3.0 (8 Dec), ci passing, last commit 13 Dec." src="assets/card-switchboard-light.svg" width="410"></picture></a>
-<a href="https://github.com/Egoushka/chronicle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chronicle-dark.svg"><img alt="Chronicle: A chat archive as memory an assistant searches over MCP. Latest release v0.9.5 (13 Dec), ci passing, last commit 13 Dec." src="assets/card-chronicle-light.svg" width="410"></picture></a>
+<a href="https://github.com/Egoushka/chargehand"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chargehand-dark.svg"><img alt="chargehand: Code answers where every claim cites a file at a pinned commit. Latest release v0.20.0 (15 Dec), ci passing, last commit 16 Dec." src="assets/card-chargehand-light.svg" width="410"></picture></a>
+<a href="https://github.com/Egoushka/attest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-attest-dark.svg"><img alt="Attest: Validates ID, tax, VAT and postal codes for 87 countries. Latest release v1.2.1 (28 Sep), ci passing, last commit 16 Dec." src="assets/card-attest-light.svg" width="410"></picture></a>
+<a href="https://github.com/Egoushka/switchboard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-switchboard-dark.svg"><img alt="switchboard: One MCP front door to your tools; every write waits for a tap. Latest release v1.3.0 (8 Dec), ci passing, last commit 16 Dec." src="assets/card-switchboard-light.svg" width="410"></picture></a>
+<a href="https://github.com/Egoushka/chronicle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chronicle-dark.svg"><img alt="Chronicle: A chat archive as memory an assistant searches over MCP. Latest release v0.10.1 (15 Dec), ci passing, last commit 16 Dec." src="assets/card-chronicle-light.svg" width="410"></picture></a>
 <!-- products:end -->
 
 ## Latest writing
 
 <!-- posts:start -->
+- `15 Dec` &nbsp;[My Limitless driver has never met a Limitless pendant](https://hrabovskyi.online/writing/limitless-after-support/?utm_source=feed&utm_medium=rss)
+- `15 Dec` &nbsp;[Nytka lets a recorder forget audio only after the server has it](https://hrabovskyi.online/writing/nytka-custody/?utm_source=feed&utm_medium=rss)
+- `15 Dec` &nbsp;[Self-hosting an Omi pendant means a Google Cloud project. Nytka is one install command.](https://hrabovskyi.online/writing/nytka-what-it-is/?utm_source=feed&utm_medium=rss)
+- `15 Dec` &nbsp;[A browser tab can be a Nytka recorder, and I have not seen it run on a phone](https://hrabovskyi.online/writing/nytka-without-a-pendant/?utm_source=feed&utm_medium=rss)
 - `27 Nov` &nbsp;[Commit the answer, not the prompt: a lock file for model-written C#](https://hrabovskyi.online/writing/implock/?utm_source=feed&utm_medium=rss)
-- `17 Oct` &nbsp;[My prompt enhancer's acceptance rate is zero, by design](https://hrabovskyi.online/writing/rewrite-nobody-can-accept/?utm_source=feed&utm_medium=rss)
-- `10 Oct` &nbsp;[HTTP 402 waited 29 years for a payer. An AI agent fits.](https://hrabovskyi.online/writing/paid-mcp-tools/?utm_source=feed&utm_medium=rss)
-- `29 Sep` &nbsp;[My orchestrator lost its first blind test, 0.333 to 0.667](https://hrabovskyi.online/writing/chargehand-blind-test/?utm_source=feed&utm_medium=rss)
-- `29 Sep` &nbsp;[My search scored 48.2% on its first eval. Then I found the scoreboard was wrong twice.](https://hrabovskyi.online/writing/chronicle-vs-grep/?utm_source=feed&utm_medium=rss)
 <!-- posts:end -->
 
 <!-- box:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-dark.svg"><img alt="Live from the box, read 14 Dec, 22:31 UTC: 182 containers running, 0 unhealthy; 35 hours coded in 30 days; 770 NuGet installs; 13 posts." src="assets/box-light.svg" width="410"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img alt="Typed in the last 30 days: Markdown 39%, Text 11%, C# 11%, Typescript 9%, Bash 4%, YAML 4%, other 22%." src="assets/languages-light.svg" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-dark.svg"><img alt="Live from the box, read 16 Dec, 01:05 UTC: 181 containers running, 0 unhealthy; 35 hours coded in 30 days; 770 NuGet installs; 17 posts." src="assets/box-light.svg" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img alt="Typed in the last 30 days: Markdown 39%, C# 11%, Text 11%, Typescript 9%, Bash 4%, YAML 4%, other 22%." src="assets/languages-light.svg" width="410"></picture>
 <!-- box:end -->
 
 ## Help and feedback
