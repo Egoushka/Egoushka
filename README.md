@@ -33,7 +33,7 @@ Read from GitHub at each redraw: the latest release, the last CI run on the main
 <!-- posts:end -->
 
 <!-- box:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-dark.svg"><img alt="Live from the box, read 21 Dec, 12:51 UTC: 185 containers running, 0 unhealthy; 18 hours coded in 30 days; 844 NuGet installs; 17 posts." src="assets/box-light.svg" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-dark.svg"><img alt="Live from the box, read 22 Dec, 12:34 UTC: 188 containers running, 0 unhealthy; 18 hours coded in 30 days; 844 NuGet installs; 17 posts." src="assets/box-light.svg" width="410"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img alt="Typed in the last 30 days: Markdown 40%, Typescript 15%, Text 8%, C# 6%, YAML 5%, Python 4%, other 22%." src="assets/languages-light.svg" width="410"></picture>
 <!-- box:end -->
 
