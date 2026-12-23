@@ -16,7 +16,7 @@ I'm a backend-first .NET developer in Kyiv. I build trade and payment flows, rec
 Read from GitHub at each redraw: the latest release, the last CI run on the main branch, the last commit.
 
 <!-- products:start -->
-<a href="https://github.com/Egoushka/chargehand"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chargehand-dark.svg"><img alt="chargehand: Code answers where every claim cites a file at a pinned commit. Latest release v0.21.0 (16 Dec), ci failing, last commit 21 Dec." src="assets/card-chargehand-light.svg" width="410"></picture></a>
+<a href="https://github.com/Egoushka/chargehand"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chargehand-dark.svg"><img alt="chargehand: Code answers where every claim cites a file at a pinned commit. Latest release v0.23.0 (23 Dec), ci failing, last commit 23 Dec." src="assets/card-chargehand-light.svg" width="410"></picture></a>
 <a href="https://github.com/Egoushka/attest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-attest-dark.svg"><img alt="Attest: Validates ID, tax, VAT and postal codes for 87 countries. Latest release v1.2.1 (28 Sep), ci passing, last commit 16 Dec." src="assets/card-attest-light.svg" width="410"></picture></a>
 <a href="https://github.com/Egoushka/switchboard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-switchboard-dark.svg"><img alt="switchboard: One MCP front door to your tools; every write waits for a tap. Latest release v1.3.0 (8 Dec), ci passing, last commit 16 Dec." src="assets/card-switchboard-light.svg" width="410"></picture></a>
 <a href="https://github.com/Egoushka/chronicle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chronicle-dark.svg"><img alt="Chronicle: A chat archive as memory an assistant searches over MCP. Latest release v1.0.2 (16 Dec), ci passing, last commit 16 Dec." src="assets/card-chronicle-light.svg" width="410"></picture></a>
@@ -25,16 +25,16 @@ Read from GitHub at each redraw: the latest release, the last CI run on the main
 ## Latest writing
 
 <!-- posts:start -->
-- `15 Dec` &nbsp;[My Limitless driver has never met a Limitless pendant](https://hrabovskyi.online/writing/limitless-after-support/?utm_source=feed&utm_medium=rss)
-- `15 Dec` &nbsp;[Nytka lets a recorder forget audio only after the server has it](https://hrabovskyi.online/writing/nytka-custody/?utm_source=feed&utm_medium=rss)
-- `15 Dec` &nbsp;[Self-hosting an Omi pendant means a Google Cloud project. Nytka is one install command.](https://hrabovskyi.online/writing/nytka-what-it-is/?utm_source=feed&utm_medium=rss)
-- `15 Dec` &nbsp;[A browser tab can be a Nytka recorder, and I have not seen it run on a phone](https://hrabovskyi.online/writing/nytka-without-a-pendant/?utm_source=feed&utm_medium=rss)
-- `27 Nov` &nbsp;[Commit the answer, not the prompt: a lock file for model-written C#](https://hrabovskyi.online/writing/implock/?utm_source=feed&utm_medium=rss)
+- `22 Dec` &nbsp;[A check that reads only the lines an agent added, and says how to fix them](https://hrabovskyi.online/writing/agent-checks-added-lines/?utm_source=feed&utm_medium=rss)
+- `22 Dec` &nbsp;[Index a repository's parts before writing another function](https://hrabovskyi.online/writing/brickyard-code-index/?utm_source=feed&utm_medium=rss)
+- `22 Dec` &nbsp;[A browser an agent drives while a person takes over at the password field](https://hrabovskyi.online/writing/periscope-shared-browser/?utm_source=feed&utm_medium=rss)
+- `22 Dec` &nbsp;[A cooking journal that a phone and an assistant can both edit](https://hrabovskyi.online/writing/recipes-cooking-journal/?utm_source=feed&utm_medium=rss)
+- `22 Dec` &nbsp;[A small front door for hundreds of MCP tools, with a tap before every write](https://hrabovskyi.online/writing/switchboard-front-door/?utm_source=feed&utm_medium=rss)
 <!-- posts:end -->
 
 <!-- box:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-dark.svg"><img alt="Live from the box, read 22 Dec, 12:34 UTC: 188 containers running, 0 unhealthy; 18 hours coded in 30 days; 844 NuGet installs; 17 posts." src="assets/box-light.svg" width="410"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img alt="Typed in the last 30 days: Markdown 40%, Typescript 15%, Text 8%, C# 6%, YAML 5%, Python 4%, other 22%." src="assets/languages-light.svg" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-dark.svg"><img alt="Live from the box, read 23 Dec, 12:17 UTC: 186 containers running, 0 unhealthy; 17 hours coded in 30 days; 855 NuGet installs; 24 posts." src="assets/box-light.svg" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img alt="Typed in the last 30 days: Markdown 40%, Typescript 16%, Text 8%, C# 6%, YAML 6%, Python 4%, other 20%." src="assets/languages-light.svg" width="410"></picture>
 <!-- box:end -->
 
 ## Help and feedback
