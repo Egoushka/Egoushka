@@ -16,10 +16,10 @@ I'm a backend-first .NET developer in Kyiv. I build trade and payment flows, rec
 Read from GitHub at each redraw: the latest release, the last CI run on the main branch, the last commit.
 
 <!-- products:start -->
-<a href="https://github.com/Egoushka/chargehand"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chargehand-dark.svg"><img alt="chargehand: Code answers where every claim cites a file at a pinned commit. Latest release v0.26.0 (25 Dec), ci passing, last commit 25 Dec." src="assets/card-chargehand-light.svg" width="410"></picture></a>
+<a href="https://github.com/Egoushka/chargehand"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chargehand-dark.svg"><img alt="chargehand: Code answers where every claim cites a file at a pinned commit. Latest release v0.29.2 (26 Dec), ci passing, last commit 26 Dec." src="assets/card-chargehand-light.svg" width="410"></picture></a>
 <a href="https://github.com/Egoushka/attest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-attest-dark.svg"><img alt="Attest: Validates ID, tax, VAT and postal codes for 87 countries. Latest release v1.2.1 (28 Sep), ci passing, last commit 24 Dec." src="assets/card-attest-light.svg" width="410"></picture></a>
 <a href="https://github.com/Egoushka/switchboard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-switchboard-dark.svg"><img alt="switchboard: One MCP front door to your tools; every write waits for a tap. Latest release v1.3.0 (8 Dec), ci passing, last commit 24 Dec." src="assets/card-switchboard-light.svg" width="410"></picture></a>
-<a href="https://github.com/Egoushka/chronicle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chronicle-dark.svg"><img alt="Chronicle: A chat archive as memory an assistant searches over MCP. Latest release v1.0.2 (16 Dec), ci passing, last commit 16 Dec." src="assets/card-chronicle-light.svg" width="410"></picture></a>
+<a href="https://github.com/Egoushka/chronicle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chronicle-dark.svg"><img alt="Chronicle: A chat archive as memory an assistant searches over MCP. Latest release v1.0.3 (26 Dec), ci passing, last commit 26 Dec." src="assets/card-chronicle-light.svg" width="410"></picture></a>
 <!-- products:end -->
 
 ## Latest writing
@@ -33,8 +33,8 @@ Read from GitHub at each redraw: the latest release, the last CI run on the main
 <!-- posts:end -->
 
 <!-- box:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-dark.svg"><img alt="Live from the box, read 25 Dec, 12:07 UTC: 184 containers running, 0 unhealthy; 16 hours coded in 30 days; 865 NuGet installs; 24 posts." src="assets/box-light.svg" width="410"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img alt="Typed in the last 30 days: Markdown 39%, Typescript 17%, Text 8%, YAML 6%, C# 5%, Python 3%, other 22%." src="assets/languages-light.svg" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-dark.svg"><img alt="Live from the box, read 26 Dec, 11:41 UTC: 190 containers running, 0 unhealthy; 15 hours coded in 30 days; 875 NuGet installs; 24 posts." src="assets/box-light.svg" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img alt="Typed in the last 30 days: Markdown 40%, Typescript 18%, Text 8%, YAML 6%, C# 4%, Python 3%, other 21%." src="assets/languages-light.svg" width="410"></picture>
 <!-- box:end -->
 
 ## Help and feedback
