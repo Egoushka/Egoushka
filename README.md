@@ -33,8 +33,7 @@ Read from GitHub at each redraw: the latest release, the last CI run on the main
 <!-- posts:end -->
 
 <!-- box:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-dark.svg"><img alt="Live from the box, read 27 Dec, 11:44 UTC: 190 containers running, 0 unhealthy; 17 hours coded in 30 days; 885 NuGet installs; 24 posts." src="assets/box-light.svg" width="410"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img alt="Typed in the last 30 days: Markdown 33%, Typescript 16%, C# 14%, Json 6%, YAML 6%, Text 6%, other 19%." src="assets/languages-light.svg" width="410"></picture>
+<a href="https://u8views.com/github/Egoushka"><img src="https://u8views.com/api/v1/github/profiles/55855551/views/day-week-month-total-count.svg"></a> 
 <!-- box:end -->
 
 ## Help and feedback
