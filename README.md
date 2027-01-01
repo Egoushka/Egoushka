@@ -16,10 +16,10 @@ I'm a backend-first .NET developer in Kyiv. I build trade and payment flows, rec
 Read from GitHub at each redraw: the latest release, the last CI run on the main branch, the last commit.
 
 <!-- products:start -->
-<a href="https://github.com/Egoushka/chargehand"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chargehand-dark.svg"><img alt="chargehand: Code answers where every claim cites a file at a pinned commit. Latest release v0.29.2 (26 Dec), ci passing, last commit 28 Dec." src="assets/card-chargehand-light.svg" width="410"></picture></a>
-<a href="https://github.com/Egoushka/attest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-attest-dark.svg"><img alt="Attest: Validates ID, tax, VAT and postal codes for 87 countries. Latest release v1.2.1 (28 Sep), ci passing, last commit 28 Dec." src="assets/card-attest-light.svg" width="410"></picture></a>
-<a href="https://github.com/Egoushka/switchboard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-switchboard-dark.svg"><img alt="switchboard: One MCP front door to your tools; every write waits for a tap. Latest release v1.3.0 (8 Dec), ci passing, last commit 27 Dec." src="assets/card-switchboard-light.svg" width="410"></picture></a>
-<a href="https://github.com/Egoushka/chronicle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chronicle-dark.svg"><img alt="Chronicle: A chat archive as memory an assistant searches over MCP. Latest release v1.0.4 (26 Dec), ci passing, last commit 27 Dec." src="assets/card-chronicle-light.svg" width="410"></picture></a>
+<a href="https://github.com/Egoushka/chargehand"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chargehand-dark.svg"><img alt="chargehand: Code answers where every claim cites a file at a pinned commit. Latest release v0.29.4 (31 Dec 2026), ci passing, last commit 31 Dec 2026." src="assets/card-chargehand-light.svg" width="410"></picture></a>
+<a href="https://github.com/Egoushka/attest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-attest-dark.svg"><img alt="Attest: Validates ID, tax, VAT and postal codes for 87 countries. Latest release v1.2.1 (28 Sep 2026), ci passing, last commit 1 Jan." src="assets/card-attest-light.svg" width="410"></picture></a>
+<a href="https://github.com/Egoushka/switchboard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-switchboard-dark.svg"><img alt="switchboard: One MCP front door to your tools; every write waits for a tap. Latest release v1.3.0 (8 Dec 2026), ci passing, last commit 27 Dec 2026." src="assets/card-switchboard-light.svg" width="410"></picture></a>
+<a href="https://github.com/Egoushka/chronicle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chronicle-dark.svg"><img alt="Chronicle: A chat archive as memory an assistant searches over MCP. Latest release v1.0.4 (26 Dec 2026), ci passing, last commit 27 Dec 2026." src="assets/card-chronicle-light.svg" width="410"></picture></a>
 <!-- products:end -->
 
 ## Latest writing
@@ -33,8 +33,8 @@ Read from GitHub at each redraw: the latest release, the last CI run on the main
 <!-- posts:end -->
 
 <!-- box:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-dark.svg"><img alt="Live from the box, read 31 Dec, 13:02 UTC: 190 containers running, 0 unhealthy; 61 hours coded in 30 days; 922 NuGet installs; 24 posts." src="assets/box-light.svg" width="410"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img alt="Typed in the last 30 days: Markdown 6%, Typescript 4%, YAML 2%, Text 1%, other 87%." src="assets/languages-light.svg" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-dark.svg"><img alt="Live from the box, read 1 Jan, 13:34 UTC: 189 containers running, 0 unhealthy; 60 hours coded in 30 days; 922 NuGet installs; 24 posts." src="assets/box-light.svg" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img alt="Typed in the last 30 days: Markdown 6%, Typescript 4%, Text 1%, YAML 1%, other 88%." src="assets/languages-light.svg" width="410"></picture>
 <!-- box:end -->
 
 ## Help and feedback
